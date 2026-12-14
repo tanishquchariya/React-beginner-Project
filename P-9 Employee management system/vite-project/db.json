@@ -1,14 +1,13 @@
-
 {
   "employees": [
     {
-      "id": "EMP001",
       "name": "Rahul Sharma",
-      "email": "rahul.sharma@gmail.com",
-      "department": "Engineering",
-      "position": "Frontend Developer",
-      "joiningDate": "2023-01-12",
-      "status": "Active"
+      "email": "rahul@gmail.com",
+      "department": "IT",
+      "position": "Senior Developer",
+      "joiningDate": "2026-11-16",
+      "status": "Active",
+      "id": "EMP001"
     },
     {
       "id": "EMP002",
@@ -47,15 +46,6 @@
       "status": "Active"
     },
     {
-      "id": "EMP006",
-      "name": "Sneha Mishra",
-      "email": "sneha.mishra@gmail.com",
-      "department": "Design",
-      "position": "UI/UX Designer",
-      "joiningDate": "2024-02-10",
-      "status": "Active"
-    },
-    {
       "id": "EMP007",
       "name": "Vikram Yadav",
       "email": "vikram.yadav@gmail.com",
@@ -71,7 +61,7 @@
       "department": "Human Resources",
       "position": "HR Executive",
       "joiningDate": "2023-04-17",
-      "status": "Inactive"
+      "status": "Active"
     },
     {
       "id": "EMP009",
@@ -108,6 +98,321 @@
       "position": "Marketing Manager",
       "joiningDate": "2022-05-30",
       "status": "Inactive"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "C94xiPN"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "g7JQFtC"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "qkzA0Ya"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "YxjMb77"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "LsoVyfC"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "Ot9vxGW"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "uHep6ef"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "5bLr0d1"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "CScXpsF"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "bEfbcBw"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "Z6z7q3e"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "7tEB8zq"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "sHUNzx0"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "r4P5lH3"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "a6voP7R"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "GeXx8xK"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "V-yjjJx"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "Vw9eBHY"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "K0KM1DS"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "91qK5dX"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "z35_vAb"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "AWlxhVi"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "ZC7rHy1"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "XWRnbzW"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "oTeHfJy"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "tXw6qBG"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "IjEd8aQ"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "zV5XEkO"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "b6RhEQX"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "kQAtSg0"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "Mu89J_6"
+    },
+    {
+      "name": "",
+      "email": "",
+      "department": "",
+      "position": "",
+      "joiningDate": "",
+      "status": "Active",
+      "id": "jvf-uz8"
+    },
+    {
+      "name": "Rahul",
+      "email": "rahul@gmail.com",
+      "department": "IT",
+      "position": "Senior Developer",
+      "joiningDate": "2026-11-16",
+      "status": "Active",
+      "id": "Q95oPIC"
+    },
+    {
+      "name": "Tanishq 2",
+      "email": "tanishqgymvideo@gmail.com",
+      "department": "Ai",
+      "position": "Dev",
+      "joiningDate": "2026-11-18",
+      "status": "Active",
+      "id": "4WK6L5G"
+    },
+    {
+      "name": "Rahul 2",
+      "email": "tanishqgymvideo3@gmail.com",
+      "department": "EC",
+      "position": "Dev Eng",
+      "joiningDate": "2026-11-07",
+      "status": "Inactive",
+      "id": "PsLhGDY"
     }
   ]
 }

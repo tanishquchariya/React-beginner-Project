@@ -1,0 +1,35 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set global website styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #21243d;
+}
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove default list markers */
+ul {
+  list-style: none;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Enable pointer cursor on buttons */
+button {
+  cursor: pointer;
+}

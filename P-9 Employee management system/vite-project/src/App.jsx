@@ -8,6 +8,7 @@ import Departments from "./pages/Departments/Departments";
 import Employees from "./pages/Employees/Employees";
 import Payroll from "./pages/Payroll/Payroll";
 import Home from "./pages/Home";
+import EmployeeList from "./pages/Employees/EmployeeList";
 const App = () => {
   return (
     <>
@@ -23,6 +24,7 @@ const App = () => {
           <Route path="/departments" element={<Departments />} />
           <Route path="/employees" element={<Employees />} />
           <Route path="/payroll" element={<Payroll />} />
+          <Route path="/api-employees" element={<EmployeeList/>} />
         </Route>
       </Routes>
     </>
