@@ -1,0 +1,42 @@
+/* Reset default browser spacing */
+* {
+  margin: 0; /* Remove default outer spacing */
+  padding: 0; /* Remove default inner spacing */
+  box-sizing: border-box; /* Include padding and border in element width */
+}
+
+/* Global website styling */
+body {
+  font-family: Arial, sans-serif; /* Set website font */
+  background-color: #f8fafc; /* Light background */
+  color: #14213d; /* Default text color */
+  line-height: 1.5; /* Space between lines of text */
+}
+
+/* Remove default anchor styling */
+a {
+  text-decoration: none; /* Remove underline */
+  color: inherit; /* Inherit parent text color */
+}
+
+/* Remove default list styling */
+ul {
+  list-style: none; /* Remove bullet points */
+}
+
+/* Apply consistent font to form elements */
+input,
+button,
+select {
+  font: inherit; /* Inherit font from parent */
+}
+
+/* Display pointer when hovering over buttons */
+button {
+  cursor: pointer;
+}
+
+/* Prevent images from overflowing their container */
+img {
+  max-width: 100%;
+}
