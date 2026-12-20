@@ -1,22 +1,21 @@
 import booksData from "../data/booksData";
 import BookCard from "../components/BookCard";
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 
 const Books = ({ searchValue, onAddBook }) => {
+  const [searchParams, setSearchParams] = useSearchParams();
 
-  // Local state for category and sorting
-  const [category, setCategory] = useState("All");
+  const category = searchParams.get("category") || "All";
   const [sortBy, setSortBy] = useState("default");
 
   // STEP 1: Filter books
   const filteredBooks = booksData.filter((item) => {
-
     const matchesSearch =
       item.title.toLowerCase().includes(searchValue.toLowerCase()) ||
       item.author.toLowerCase().includes(searchValue.toLowerCase());
 
-    const matchesCategory =
-      category === "All" || item.category === category;
+    const matchesCategory = category === "All" || item.category === category;
 
     return matchesSearch && matchesCategory;
   });
@@ -27,13 +26,10 @@ const Books = ({ searchValue, onAddBook }) => {
   // STEP 3: Apply sorting
   if (sortBy === "price-low") {
     sortedBooks.sort((a, b) => a.price - b.price);
-
   } else if (sortBy === "price-high") {
     sortedBooks.sort((a, b) => b.price - a.price);
-
   } else if (sortBy === "rating") {
     sortedBooks.sort((a, b) => b.rating - a.rating);
-
   } else if (sortBy === "name") {
     sortedBooks.sort((a, b) => a.title.localeCompare(b.title));
   }
@@ -44,13 +40,12 @@ const Books = ({ searchValue, onAddBook }) => {
       <h1>Explore Our Books</h1>
 
       <div className="books-filters">
-
         {/* Category filter */}
         <select
           value={category}
-          onChange={(event) =>
-            setCategory(event.target.value)
-          }
+          onChange={(event) => {
+            setSearchParams({ category: event.target.value });
+          }}
         >
           <option value="All">All Categories</option>
           <option value="Fiction">Fiction</option>
@@ -64,9 +59,7 @@ const Books = ({ searchValue, onAddBook }) => {
         {/* Sorting filter */}
         <select
           value={sortBy}
-          onChange={(event) =>
-            setSortBy(event.target.value)
-          }
+          onChange={(event) => setSortBy(event.target.value)}
         >
           <option value="default">Default Sorting</option>
           <option value="price-low">Price: Low to High</option>
@@ -74,25 +67,17 @@ const Books = ({ searchValue, onAddBook }) => {
           <option value="rating">Highest Rating</option>
           <option value="name">Name: A-Z</option>
         </select>
-
       </div>
 
       {/* Display matching books */}
       <div className="books-grid">
-
         {sortedBooks.length === 0 ? (
           <p className="no-results">No books found</p>
-        ) : 
-        (
+        ) : (
           sortedBooks.map((item) => (
-            <BookCard
-              key={item.id}
-              book={item}
-              onAddBook={onAddBook}
-            />
+            <BookCard key={item.id} book={item} onAddBook={onAddBook} />
           ))
         )}
-
       </div>
     </div>
   );

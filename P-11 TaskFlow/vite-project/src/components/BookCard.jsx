@@ -1,21 +1,39 @@
+import { ShoppingCart, Star } from "lucide-react";
+import { Link } from "react-router-dom";
+
 const BookCard = ({ book, onAddBook }) => {
   return (
     <div className="book-card">
 
-      <h2>{book.title}</h2>
+      <Link
+        to={`/books/${book.id}`}
+        className="book-content"
+      >
+        <img
+          className="book-image"
+          src={book.image}
+          alt={book.title}
+        />
 
-      <p>Author: {book.author}</p>
+        <div className="book-info">
+          <h2>{book.title}</h2>
 
-      <p className="book-price">₹{book.price}</p>
+          <p>by {book.author}</p>
 
-      <p>Category: {book.category}</p>
+          <div className="book-rating">
+            <Star size={14} color="#f59e0b" fill="#f59e0b" />
+            <span>{book.rating}</span>
+          </div>
 
-      <p>Rating: ⭐ {book.rating}</p>
+          <p className="book-price">₹{book.price}</p>
+        </div>
+      </Link>
 
       <button
         type="button"
         onClick={() => onAddBook(book)}
       >
+        <ShoppingCart size={16} />
         Add to Cart
       </button>
 

@@ -468,3 +468,890 @@
   color: white; /* White text */
   border-radius: 8px; /* Rounded corners */
 }
+
+/* Individual book card */
+.book-card {
+  padding: 12px; /* Reduce unnecessary card spacing */
+  gap: 12px; /* Space between content and button */
+  border-radius: 12px; /* Rounded card corners */
+}
+
+/* Image and information container */
+.book-content {
+  display: flex; /* Arrange image and details horizontally */
+  align-items: flex-start; /* Align content at the top */
+  gap: 12px; /* Space between image and details */
+}
+
+/* Book cover */
+.book-image {
+  width: 85px; /* Fixed image width */
+  height: 145px; /* Limit image height */
+  object-fit: contain; /* Preserve artwork without cropping */
+  border-radius: 30px; /* Rounded image corners */
+  flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+/* Book information container */
+.book-info {
+  display: flex; /* Enable Flexbox */
+  flex-direction: column; /* Arrange details vertically */
+  flex: 1; /* Occupy remaining available space */
+  min-width: 0; /* Allow content to shrink */
+  gap: 8px; /* Space between details */
+}
+
+/* Book title */
+.book-info h2 {
+  font-size: 15px; /* Compact title size */
+  line-height: 1.4; /* Improve text readability */
+  overflow-wrap: anywhere; /* Prevent long words overflowing */
+}
+
+/* Book author */
+.book-info p {
+  font-size: 12px; /* Smaller secondary text */
+}
+
+/* Rating container */
+.book-rating {
+  display: flex; /* Arrange star and rating horizontally */
+  align-items: center; /* Vertically center elements */
+  gap: 5px; /* Space between star and rating */
+  font-size: 12px; /* Rating text size */
+}
+
+/* Book price */
+.book-card .book-price {
+  font-size: 18px; /* Highlight price */
+  font-weight: 700; /* Bold text */
+  color: #3654e8; /* Primary blue color */
+}
+
+/* Add to Cart button */
+.book-card button {
+  display: flex; /* Arrange icon and text horizontally */
+  align-items: center; /* Vertically center elements */
+  justify-content: center; /* Center button content */
+  gap: 6px; /* Space between icon and text */
+  background-color: #eef2ff; /* Light blue background */
+  color: #3654e8; /* Blue text */
+  font-size: 13px; /* Compact button text */
+  padding: 10px; /* Button inner spacing */
+}
+
+/* Add to Cart hover effect */
+.book-card button:hover {
+  background-color: #3654e8; /* Dark blue background */
+  color: white; /* White text on hover */
+}
+
+/* ==================== HOME PAGE ==================== */
+
+.home-container {
+  max-width: 1600px; /* Limit maximum page width */
+  margin: 0 auto; /* Center the page horizontally */
+  padding: 24px 4%; /* Space around the page */
+}
+
+/* Hero section */
+.hero-section {
+  display: flex; /* Arrange text and image horizontally */
+  align-items: center; /* Vertically align both sections */
+  justify-content: space-between; /* Distribute available space */
+  gap: 30px; /* Space between text and image */
+  padding: 45px; /* Inner section spacing */
+  background-color: #eef2ff; /* Light blue background */
+  border-radius: 16px; /* Rounded section corners */
+  overflow: hidden; /* Prevent content overflowing */
+}
+
+/* Left-side content */
+.hero-content {
+  flex: 1; /* Occupy available space */
+  min-width: 0; /* Allow content to shrink */
+}
+
+/* Welcome message */
+.hero-welcome {
+  display: inline-flex; /* Arrange icon and text horizontally */
+  align-items: center; /* Vertically align elements */
+  gap: 6px; /* Space between icon and text */
+  padding: 6px 12px; /* Inner spacing */
+  background-color: #dfe6ff; /* Light blue background */
+  color: #3654e8; /* Primary text color */
+  border-radius: 8px; /* Rounded corners */
+  font-size: 13px; /* Small text size */
+  font-weight: 600; /* Semi-bold text */
+  margin-bottom: 16px; /* Space below welcome message */
+}
+
+/* Hero heading */
+.hero-content h1 {
+  font-size: clamp(30px, 3.4vw, 48px); /* Responsive heading size */
+  font-weight: 800; /* Extra bold heading */
+  line-height: 1.2; /* Space between heading lines */
+  color: #141f47; /* Dark navy color */
+  margin-bottom: 18px; /* Space below heading */
+}
+
+/* Highlight the word Book */
+.hero-content h1 span {
+  color: #3654e8; /* Primary blue color */
+}
+
+/* Hero description */
+.hero-content p {
+  font-size: 17px; /* Description text size */
+  line-height: 1.7; /* Comfortable reading spacing */
+  color: #64748b; /* Secondary text color */
+  max-width: 500px; /* Limit paragraph width */
+  margin-bottom: 24px; /* Space below description */
+}
+
+/* Hero buttons container */
+.hero-buttons {
+  display: flex; /* Arrange buttons horizontally */
+  flex-wrap: wrap; /* Allow wrapping on small screens */
+  gap: 12px; /* Space between buttons */
+}
+
+/* Browse Books link styled as a button */
+.hero-btn {
+  display: inline-flex; /* Arrange icon and text */
+  align-items: center; /* Vertically center elements */
+  justify-content: center; /* Horizontally center elements */
+  gap: 10px; /* Space between icon and text */
+  padding: 13px 22px; /* Button inner spacing */
+  background-color: #3654e8; /* Primary background */
+  color: white; /* White text */
+  border-radius: 10px; /* Rounded button corners */
+  font-weight: 600; /* Semi-bold text */
+  font-size: 15px; /* Button text size */
+  transition: background-color 0.2s ease; /* Smooth hover */
+}
+
+.hero-btn:hover {
+  background-color: #2943ca; /* Darker blue on hover */
+}
+
+/* Right-side illustration container */
+.hero-image {
+  flex: 1; /* Occupy available space */
+  min-width: 0; /* Allow image container to shrink */
+}
+
+/* Hero illustration */
+.hero-image img {
+  display: block; /* Remove inline image spacing */
+  width: 100%; /* Fit container width */
+  height: auto; /* Maintain original aspect ratio */
+  object-fit: contain; /* Preserve entire image */
+  border-radius: 12px; /* Rounded corners */
+}
+
+/* ==================== FEATURED BOOKS ==================== */
+
+.featured-section {
+  margin-top: 32px; /* Space above featured books */
+}
+
+/* Section heading container */
+.section-heading {
+  display: flex; /* Arrange heading and link horizontally */
+  align-items: center; /* Vertically align elements */
+  justify-content: space-between; /* Separate heading and link */
+  gap: 16px; /* Space between elements */
+  margin-bottom: 20px; /* Space below heading */
+}
+
+/* Section title */
+.section-heading h2 {
+  font-size: 26px; /* Heading size */
+  font-weight: 700; /* Bold heading */
+  color: #141f47; /* Dark navy color */
+}
+
+/* Section description */
+.section-heading p {
+  font-size: 15px; /* Description size */
+  color: #64748b; /* Secondary text color */
+  margin-top: 4px; /* Space below title */
+}
+
+/* View All Books link */
+.view-all {
+  display: inline-flex; /* Arrange text and arrow */
+  align-items: center; /* Vertically align elements */
+  gap: 8px; /* Space between text and arrow */
+  color: #3654e8; /* Primary blue */
+  font-weight: 600; /* Semi-bold text */
+  font-size: 14px; /* Text size */
+  flex-shrink: 0; /* Prevent link from shrinking */
+}
+
+/* Featured books grid */
+.featured-section .books-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  /* Display six columns on large screens */
+
+  gap: 14px; /* Space between cards */
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+@media (max-width: 1400px) {
+  .featured-section .books-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* Display three cards per row */
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column; /* Stack content and image */
+    padding: 25px; /* Reduce inner spacing */
+  }
+
+  .hero-image {
+    width: 100%; /* Use full available width */
+  }
+
+  .featured-section .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Display two cards per row */
+  }
+}
+
+@media (max-width: 520px) {
+  .home-container {
+    padding: 16px; /* Reduce mobile page spacing */
+  }
+
+  .featured-section .books-grid {
+    grid-template-columns: 1fr; /* One card per row */
+  }
+
+  .section-heading {
+    flex-wrap: wrap; /* Allow heading and link to wrap */
+  }
+}
+
+/* Shop by Categories section */
+.categories-section {
+  margin-top: 32px; /* Space above category section */
+}
+
+.categories-grid {
+  display: grid; /* Enable grid layout */
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px; /* Space between category cards */
+}
+
+.category-card {
+  display: flex; /* Arrange icon and name horizontally */
+  align-items: center; /* Vertically center elements */
+  gap: 12px; /* Space between icon and text */
+  padding: 16px; /* Inner spacing */
+  background-color: #ffffff; /* White background */
+  border: 1px solid #e2e8f0; /* Light border */
+  border-radius: 12px; /* Rounded corners */
+  font-size: 14px; /* Text size */
+  font-weight: 600; /* Semi-bold text */
+  transition: 0.2s ease; /* Smooth hover effect */
+}
+
+.category-card:hover {
+  border-color: #3654e8; /* Blue border on hover */
+  transform: translateY(-3px); /* Move card upward */
+}
+
+.category-icon {
+  display: flex; /* Enable Flexbox */
+  align-items: center; /* Vertically center icon */
+  justify-content: center; /* Horizontally center icon */
+  width: 44px; /* Icon container width */
+  height: 44px; /* Icon container height */
+  border-radius: 10px; /* Rounded corners */
+  flex-shrink: 0; /* Prevent shrinking */
+}
+
+/* ==================== BENEFITS SECTION ==================== */
+
+.benefits-section {
+  display: grid; /* Enable grid layout */
+  grid-template-columns: repeat(3, 1fr); /* Three equal columns */
+  gap: 20px; /* Space between items */
+  background-color: #eef2ff; /* Light blue background */
+  padding: 24px; /* Inner spacing */
+  margin-top: 32px; /* Space above section */
+  border-radius: 12px; /* Rounded corners */
+}
+
+.benefit-item {
+  display: flex; /* Arrange icon and text horizontally */
+  align-items: center; /* Vertically align elements */
+  justify-content: center; /* Horizontally center content */
+  gap: 15px; /* Space between icon and text */
+}
+
+.benefit-item svg {
+  color: #3654e8; /* Blue icon color */
+  flex-shrink: 0; /* Prevent icon shrinking */
+}
+
+.benefit-item h3 {
+  font-size: 16px; /* Heading size */
+  color: #141f47; /* Dark navy color */
+}
+
+.benefit-item p {
+  font-size: 13px; /* Description size */
+  color: #64748b; /* Secondary text color */
+  margin-top: 4px; /* Space below heading */
+}
+
+@media (max-width: 768px) {
+  .benefits-section {
+    grid-template-columns: 1fr; /* Stack items on mobile */
+  }
+
+  .benefit-item {
+    justify-content: flex-start; /* Align items consistently */
+  }
+}
+
+/* ==================== FOOTER ==================== */
+
+.footer {
+  background-color: #ffffff; /* White background */
+  border-top: 1px solid #e2e8f0; /* Top separator */
+  margin-top: 32px; /* Space above footer */
+}
+
+.footer-container {
+  display: grid; /* Enable grid layout */
+  grid-template-columns: 2fr 1fr 1fr 1.5fr; /* Column sizes */
+  gap: 30px; /* Space between columns */
+  max-width: 1600px; /* Maximum content width */
+  margin: 0 auto; /* Center content */
+  padding: 32px 4%; /* Inner spacing */
+}
+
+.footer-brand p {
+  color: #64748b; /* Secondary text color */
+  font-size: 14px; /* Text size */
+  margin-top: 12px; /* Space below logo */
+}
+
+.footer-links,
+.footer-contact {
+  display: flex; /* Enable Flexbox */
+  flex-direction: column; /* Arrange content vertically */
+  gap: 10px; /* Space between elements */
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #141f47; /* Dark heading color */
+  font-size: 16px; /* Heading size */
+}
+
+.footer-links a,
+.footer-contact p {
+  color: #64748b; /* Secondary text color */
+  font-size: 14px; /* Text size */
+}
+
+.footer-links a:hover {
+  color: #3654e8; /* Blue hover color */
+}
+
+.footer-contact p {
+  display: flex; /* Arrange icon and text */
+  align-items: center; /* Vertically center elements */
+  gap: 8px; /* Space between icon and text */
+  overflow-wrap: anywhere; /* Prevent long email overflowing */
+}
+
+.footer-bottom {
+  padding: 16px; /* Inner spacing */
+  text-align: center; /* Center copyright */
+  border-top: 1px solid #e2e8f0; /* Separator */
+  font-size: 13px; /* Small text */
+  color: #64748b; /* Secondary text color */
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Two columns on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr; /* One column on mobile */
+  }
+}
+
+/* ==================== BOOK DETAILS ==================== */
+
+.book-details-container {
+  max-width: 1300px; /* Limit page width */
+  margin: 0 auto; /* Center the container */
+  padding: 35px 4%; /* Space around page */
+}
+
+/* Breadcrumb navigation */
+.breadcrumb {
+  display: flex; /* Arrange links horizontally */
+  align-items: center; /* Vertically align links */
+  flex-wrap: wrap; /* Wrap on smaller screens */
+  gap: 10px; /* Space between links */
+  margin-bottom: 25px; /* Space below navigation */
+  color: #64748b; /* Secondary text color */
+  font-size: 14px; /* Navigation text size */
+}
+
+.breadcrumb a:hover {
+  color: #3654e8; /* Highlight link on hover */
+}
+
+/* Main book details container */
+.book-details-content {
+  display: grid; /* Enable grid layout */
+  grid-template-columns: 40% 1fr; /* Image and information */
+  gap: 50px; /* Space between sections */
+  padding: 32px; /* Inner spacing */
+  background-color: #ffffff; /* White background */
+  border: 1px solid #e2e8f0; /* Light border */
+  border-radius: 16px; /* Rounded corners */
+}
+
+/* Book image background */
+.book-details-image {
+  display: flex; /* Enable Flexbox */
+  justify-content: center; /* Horizontally center image */
+  align-items: center; /* Vertically center image */
+  background-color: #eef2ff; /* Light blue background */
+  padding: 30px; /* Space around image */
+  border-radius: 12px; /* Rounded corners */
+}
+
+/* Individual book cover */
+.book-details-image img {
+  width: 100%; /* Fit available width */
+  max-width: 240px; /* Limit image width */
+  height: 360px; /* Consistent image height */
+  object-fit: contain; /* Preserve complete cover */
+}
+
+/* Right-side information */
+.book-details-info {
+  display: flex; /* Enable Flexbox */
+  flex-direction: column; /* Arrange details vertically */
+  justify-content: center; /* Center content vertically */
+  gap: 16px; /* Space between elements */
+  min-width: 0; /* Prevent grid overflow */
+}
+
+/* Book category */
+.details-category {
+  color: #3654e8; /* Primary blue */
+  font-size: 14px; /* Category text size */
+  font-weight: 600; /* Semi-bold text */
+  text-transform: uppercase; /* Convert to uppercase */
+}
+
+/* Book title */
+.book-details-info h1 {
+  font-size: 36px; /* Large heading */
+  color: #141f47; /* Dark navy */
+  line-height: 1.2; /* Heading line spacing */
+}
+
+/* Author name */
+.details-author {
+  font-size: 17px; /* Author text size */
+  color: #64748b; /* Secondary text */
+}
+
+/* Book price */
+.book-details-info .book-price {
+  font-size: 30px; /* Highlight price */
+  font-weight: 700; /* Bold text */
+  color: #3654e8; /* Primary color */
+}
+
+/* Quantity heading */
+.book-details-info h3 {
+  font-size: 16px; /* Heading size */
+  color: #141f47; /* Dark navy */
+}
+
+/* Quantity control icons */
+.quantity-controls button {
+  display: flex; /* Enable Flexbox */
+  align-items: center; /* Vertically center icon */
+  justify-content: center; /* Horizontally center icon */
+}
+
+/* Calculated total price */
+.details-total {
+  font-size: 20px; /* Total text size */
+  font-weight: 600; /* Semi-bold text */
+  color: #141f47; /* Dark navy */
+}
+
+/* Add to Cart button */
+.details-add-btn {
+  display: flex; /* Arrange icon and text */
+  align-items: center; /* Vertically center content */
+  justify-content: center; /* Horizontally center content */
+  gap: 10px; /* Space between icon and text */
+  width: 100%; /* Use available width */
+  max-width: 280px; /* Limit button width */
+  padding: 14px 24px; /* Button inner spacing */
+  background-color: #3654e8; /* Blue background */
+  color: white; /* White text */
+  border: none; /* Remove default border */
+  border-radius: 8px; /* Rounded corners */
+  font-weight: 600; /* Semi-bold text */
+  transition: background-color 0.2s ease; /* Smooth hover */
+}
+
+.details-add-btn:hover {
+  background-color: #2943ca; /* Darker blue on hover */
+}
+
+/* Invalid book message */
+.book-not-found {
+  text-align: center; /* Center message */
+  padding: 80px 20px; /* Space around message */
+}
+
+.book-not-found a {
+  color: #3654e8; /* Blue navigation link */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .book-details-content {
+    grid-template-columns: 1fr; /* Single column layout */
+    padding: 20px; /* Reduce spacing */
+    gap: 24px; /* Reduce section gap */
+  }
+
+  .book-details-image img {
+    height: 260px; /* Smaller book cover */
+  }
+
+  .book-details-info h1 {
+    font-size: 28px; /* Smaller heading */
+  }
+
+  .details-add-btn {
+    max-width: 100%; /* Full-width button */
+  }
+}
+
+/* ================= BOOK CARD LINK ================= */
+
+.book-content {
+  text-decoration: none; /* Remove link underline */
+  color: inherit; /* Keep existing text color */
+}
+
+.book-content:hover h2 {
+  color: #3654e8; /* Highlight clickable title */
+}
+
+/* ================= SHOPPING CART ================= */
+
+.shopping-cart {
+  max-width: 1300px; /* Limit page width */
+  margin: 0 auto; /* Center the container */
+  padding: 40px 5%; /* Add page spacing */
+  min-height: 70vh; /* Maintain page height */
+}
+
+.shopping-cart h1 {
+  font-size: 32px; /* Main heading size */
+  color: #14213d; /* Dark navy heading */
+  margin-bottom: 30px; /* Space below heading */
+}
+
+.cart-layout {
+  display: grid; /* Create two columns */
+  grid-template-columns: 2fr 1fr; /* Give books more space */
+  gap: 28px; /* Space between columns */
+  align-items: start; /* Align both sections at top */
+}
+
+.cart-books {
+  display: flex; /* Enable Flexbox */
+  flex-direction: column; /* Stack books vertically */
+  gap: 18px; /* Space between books */
+}
+
+/* Individual book */
+
+.cart-book {
+  display: flex; /* Arrange content horizontally */
+  align-items: center; /* Center vertically */
+  gap: 22px; /* Space between elements */
+  background: white; /* Card background */
+  padding: 20px; /* Inner spacing */
+  border: 1px solid #e2e8f0; /* Light border */
+  border-radius: 14px; /* Rounded corners */
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+}
+
+.cart-book-image {
+  width: 95px; /* Book cover width */
+  height: 145px; /* Book cover height */
+  object-fit: contain; /* Show entire book cover */
+  display: block; /* Remove inline image spacing */
+}
+
+.cart-book-info {
+  flex: 1; /* Occupy remaining space */
+  display: flex; /* Enable Flexbox */
+  flex-direction: column; /* Stack book information */
+  gap: 10px; /* Space between details */
+}
+
+.cart-book-info h2 {
+  font-size: 20px;
+  color: #14213d;
+}
+
+.cart-book-info p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.cart-book-info h3 {
+  color: #3654e8;
+  font-size: 18px;
+}
+
+/* Quantity buttons */
+
+.cart-quantity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-quantity button {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  color: #3654e8;
+  border: 1px solid #dbe4ff;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.cart-quantity button:hover:not(:disabled) {
+  background: #3654e8;
+  color: white;
+}
+
+.cart-quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cart-quantity span {
+  font-weight: 600;
+  color: #14213d;
+}
+
+/* Price and remove button */
+
+.cart-book-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 25px;
+}
+
+.cart-book-actions h3 {
+  color: #14213d;
+  font-size: 21px;
+}
+
+.cart-book-actions button,
+.cart-bottom button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cart-book-actions button:hover,
+.cart-bottom button:hover {
+  color: #b91c1c;
+}
+
+/* Bottom navigation */
+
+.cart-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 12px;
+}
+
+.cart-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #3654e8;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ================= ORDER SUMMARY ================= */
+
+.order-summary {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 26px;
+  position: sticky; /* Keep summary visible while scrolling */
+  top: 20px; /* Distance from viewport top */
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.order-summary h2 {
+  font-size: 23px;
+  color: #14213d;
+  margin-bottom: 25px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.free-delivery {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+  margin-top: 10px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #14213d;
+}
+
+.checkout-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #3654e8;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.checkout-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ================= EMPTY CART ================= */
+
+.empty-cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  padding: 70px 20px;
+  background: white;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+}
+
+.empty-cart svg {
+  color: #3654e8;
+}
+
+.empty-cart p {
+  color: #64748b;
+}
+
+.continue-shopping {
+  background: #3654e8;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* ================= RESPONSIVE CART ================= */
+
+@media (max-width: 850px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 500px) {
+  .cart-book {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 15px;
+  }
+
+  .cart-book-image {
+    width: 75px;
+    height: 115px;
+  }
+
+  .cart-book-info h2 {
+    font-size: 17px;
+  }
+
+  .cart-book-actions {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cart-bottom {
+    flex-wrap: wrap;
+  }
+}

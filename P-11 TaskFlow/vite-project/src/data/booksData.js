@@ -6,6 +6,7 @@ const booksData = [
     price: 299,
     category: "Fiction",
     rating: 4.8,
+    image: "/images/books/the-silent-mountain.png",
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ const booksData = [
     price: 399,
     category: "Self Help",
     rating: 4.7,
+    image: "/images/books/better-habits.png",
   },
   {
     id: 3,
@@ -22,6 +24,7 @@ const booksData = [
     price: 599,
     category: "Tech",
     rating: 4.9,
+    image: "/images/books/learn-react.png",
   },
   {
     id: 4,
@@ -30,6 +33,7 @@ const booksData = [
     price: 499,
     category: "History",
     rating: 4.6,
+    image: "/images/books/world-history.png",
   },
   {
     id: 5,
@@ -38,6 +42,7 @@ const booksData = [
     price: 349,
     category: "Business",
     rating: 4.7,
+    image: "/images/books/business-basics.png",
   },
   {
     id: 6,
@@ -46,6 +51,7 @@ const booksData = [
     price: 249,
     category: "Kids",
     rating: 4.8,
+    image: "/images/books/the-little-explorer.png",
   },
   {
     id: 7,
@@ -54,6 +60,7 @@ const booksData = [
     price: 449,
     category: "Fiction",
     rating: 4.5,
+    image: "/images/books/the-lost-kingdom.png",
   },
   {
     id: 8,
@@ -62,6 +69,7 @@ const booksData = [
     price: 299,
     category: "Self Help",
     rating: 4.6,
+    image: "/images/books/master-your-mind.png",
   },
   {
     id: 9,
@@ -70,6 +78,7 @@ const booksData = [
     price: 699,
     category: "Tech",
     rating: 4.9,
+    image: "/images/books/javascript-fundamentals.png",
   },
   {
     id: 10,
@@ -78,6 +87,7 @@ const booksData = [
     price: 549,
     category: "History",
     rating: 4.4,
+    image: "/images/books/ancient-civilizations.png",
   },
   {
     id: 11,
@@ -86,6 +96,7 @@ const booksData = [
     price: 599,
     category: "Business",
     rating: 4.8,
+    image: "/images/books/the-startup-journey.png",
   },
   {
     id: 12,
@@ -94,6 +105,7 @@ const booksData = [
     price: 199,
     category: "Kids",
     rating: 4.5,
+    image: "/images/books/adventures-in-space.png",
   },
 ];
 

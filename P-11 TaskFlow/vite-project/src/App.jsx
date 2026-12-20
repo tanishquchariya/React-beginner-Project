@@ -4,6 +4,8 @@ import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Books from "./pages/Books";
 import Cart from "./pages/Cart";
+import Footer from "./components/Footer";
+import BookDetails from "./pages/BookDetails";
 import "./App.css";
 
 const App = () => {
@@ -14,7 +16,7 @@ const App = () => {
   const [cart, setCart] = useState([]);
 
   // Function to add a selected book to the cart
-  const addToCart = (selectedBook) => {
+  const addToCart = (selectedBook, quantityToAdd = 1) => {
     setCart((prevCart) => {
       // Step 1: Find whether the selected book already exists
       const existingBook = prevCart.find((item) => item.id === selectedBook.id);
@@ -27,7 +29,7 @@ const App = () => {
             // Copy the object and increase its quantity
             return {
               ...item,
-              quantity: item.quantity + 1,
+              quantity: item.quantity + quantityToAdd,
             };
           } else {
             // Return other books without any changes
@@ -36,7 +38,7 @@ const App = () => {
         });
       } else {
         // Step 3: Add a new book with quantity 1
-        return [...prevCart, { ...selectedBook, quantity: 1 }];
+        return [...prevCart, { ...selectedBook, quantity: quantityToAdd}];
       }
     });
   };
@@ -78,8 +80,8 @@ const App = () => {
     });
   };
   const clearCart = () => {
-  setCart([]);
-};
+    setCart([]);
+  };
   return (
     <div>
       <Navbar
@@ -89,7 +91,7 @@ const App = () => {
       />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Home onAddBook={addToCart} />} />
 
         <Route
           path="/books"
@@ -107,7 +109,12 @@ const App = () => {
             />
           }
         />
+        <Route
+          path="/books/:id"
+          element={<BookDetails onAddBook={addToCart} />}
+        />
       </Routes>
+      <Footer />
     </div>
   );
 };
