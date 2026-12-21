@@ -6,6 +6,8 @@ import Books from "./pages/Books";
 import Cart from "./pages/Cart";
 import Footer from "./components/Footer";
 import BookDetails from "./pages/BookDetails";
+import Register from "./pages/Register";
+import Login from "./pages/Login";
 import "./App.css";
 
 const App = () => {
@@ -113,6 +115,8 @@ const App = () => {
           path="/books/:id"
           element={<BookDetails onAddBook={addToCart} />}
         />
+        <Route path="/register" element={<Register />} />
+        <Route path="/login" element={<Login />} />
       </Routes>
       <Footer />
     </div>

@@ -68,8 +68,8 @@ const Navbar = ({ searchValue, onSearchChange, cartCount }) => {
 
         {/* Authentication buttons */}
         <div className="nav-auth">
-          <button type="button">Login</button>
-          <button type="button">Sign Up</button>
+          <Link to="/login">Login</Link>
+          <Link to="/register">Sign Up</Link>
         </div>
       </div>
     </nav>
